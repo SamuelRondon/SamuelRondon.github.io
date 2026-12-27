@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.androx.turnodeelfo",
+      "sha256_cert_fingerprints": [
+        "43:77:C6:43:41:32:6C:89:78:6B:60:1A:30:1A:FA:00:51:8B:BB:AD:8E:2C:FC:17:18:44:AA:53:6A:31:AA:4F"
+      ]
+    }
+  }
+]
